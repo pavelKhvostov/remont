@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ремонт квартир под ключ в Краснодаре — оплата по факту, договор | РемонтПодКлюч</title>
+<meta name="description" content="Ремонт под ключ в Краснодаре: сначала работа — потом оплата, фиксированная смета, рассрочка 0%, гарантия. 5 бригад, 5+ лет. Бесплатный замер." />
+<!--
+  ЗАМЕНИТЬ ПЕРЕД ПУБЛИКАЦИЕЙ:
+  • Телефон +7 (000) 000-00-00  → ваш номер (ищите data-phone и tel:)
+  • Цифры счётчиков (объекты, годы, гарантия) → свои
+  • Фото в /assets → ваши «до/после» (имена файлов оставьте те же — заменится автоматически)
+  • Ссылки на Telegram/WhatsApp
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- декоративные плавающие световые пятна на фоне всей страницы -->
+<div class="bg-orbs" aria-hidden="true">
+  <span class="orb orb-1"></span>
+  <span class="orb orb-2"></span>
+  <span class="orb orb-3"></span>
+</div>
+
+<!-- ====================== NAV ====================== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#hero" class="brand">
+      <span class="brand-mark">⌂</span>
+      <span class="brand-name">Ремонт<b>ПодКлюч</b></span>
+    </a>
+    <nav class="nav-pill">
+      <a href="#hero" class="active">Главная</a>
+      <a href="#works">Работы</a>
+      <a href="#prices">Цены</a>
+      <a href="#process">Этапы</a>
+      <a href="#reviews">Отзывы</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="tel:+70000000000" class="nav-phone" data-phone>+7 (000) 000-00-00</a>
+      <a href="#contact" class="btn btn-primary btn-sm">Рассчитать</a>
+    </div>
+    <button class="nav-burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ====================== HERO ====================== -->
+<section class="hero" id="hero">
+  <div class="hero-bg" style="background-image:url('assets/hero.jpg')"></div>
+  <div class="hero-bg-overlay"></div>
+
+  <div class="hero-content container">
+    <div class="hero-left reveal">
+      <span class="eyebrow">Краснодар · ремонт под ключ · 5 бригад</span>
+      <h1 class="hero-title">Ремонт квартир под ключ —<br><span class="grad-text">сначала работа, потом оплата</span></h1>
+      <p class="hero-sub">Работаем по договору с фиксированной сметой. Оплата по факту выполненного этапа — вы не рискуете деньгами. Рассрочка&nbsp;0%.</p>
+      <ul class="hero-bullets">
+        <li>Договор и смета фиксируются — цена не вырастет</li>
+        <li>5 бригад — берём ваш объект без очереди</li>
+        <li>Помогаем выбрать и закупить материалы</li>
+      </ul>
+      <div class="hero-cta">
+        <a href="#calc" class="btn btn-primary btn-lg">Рассчитать стоимость за 1 минуту →</a>
+        <span class="hero-cta-note">Ответим в течение 5 минут · Замер бесплатно</span>
+      </div>
+    </div>
+
+    <!-- плавающая стеклянная панель «последние объекты» (как Chat в референсе) -->
+    <aside class="glass panel-objects float-card reveal" data-float="0.5">
+      <div class="panel-head">
+        <h3>Последние объекты</h3>
+        <p>Реальные работы наших бригад в Краснодаре</p>
+      </div>
+      <ul class="obj-list">
+        <li><img src="assets/obj1.jpg" alt="" loading="lazy"><div><b>ЖК «Самолёт»</b><span>2-комн · 58 м² · под ключ</span></div></li>
+        <li><img src="assets/obj2.jpg" alt="" loading="lazy"><div><b>ЖК «Догма Парк»</b><span>1-комн · 42 м² · предчистовая</span></div></li>
+        <li><img src="assets/obj3.jpg" alt="" loading="lazy"><div><b>ЖК «Опера»</b><span>студия · 28 м² · под сдачу</span></div></li>
+        <li><img src="assets/obj4.jpg" alt="" loading="lazy"><div><b>ЖК «Цитрус»</b><span>3-комн · 82 м² · дизайн-проект</span></div></li>
+        <li><img src="assets/obj5.jpg" alt="" loading="lazy"><div><b>Восточно-Кругликовский</b><span>2-комн · 61 м² · под ключ</span></div></li>
+      </ul>
+    </aside>
+  </div>
+
+  <!-- нижняя стеклянная панель статистики (как Overview в референсе) -->
+  <div class="container">
+    <div class="glass panel-overview float-card reveal" data-float="0.3">
+      <div class="overview-head">
+        <h3>О компании</h3>
+        <p>Коротко о нас в цифрах</p>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-ico">🏠</span>
+          <div class="stat-num" data-count="480" data-suffix="+">0</div>
+          <div class="stat-label">Сдано объектов</div>
+          <span class="chip up">▲ 7.8%</span>
+        </div>
+        <div class="stat">
+          <span class="stat-ico">👷</span>
+          <div class="stat-num" data-count="5">0</div>
+          <div class="stat-label">Бригад в работе</div>
+          <span class="chip up">▲ 6.9%</span>
+        </div>
+        <div class="stat">
+          <span class="stat-ico">📅</span>
+          <div class="stat-num" data-count="5" data-suffix="+">0</div>
+          <div class="stat-label">Лет на рынке</div>
+          <span class="chip up">▲ 4.6%</span>
+        </div>
+        <div class="stat">
+          <span class="stat-ico">🛡️</span>
+          <div class="stat-num" data-count="3">0</div>
+          <div class="stat-label">Года гарантии</div>
+          <span class="chip up">▲ 3.4%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== ПРЕИМУЩЕСТВА ====================== -->
+<section class="section" id="advantages">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Почему с нами не страшно</span>
+      <h2>Мы убираем главные риски ремонта</h2>
+    </div>
+    <div class="cards-4">
+      <div class="glass card-adv reveal"><span class="adv-ico">💳</span><h3>Сначала работа — потом оплата</h3><p>Платите за этап только после того, как он принят. Никакой предоплаты «на свой риск».</p></div>
+      <div class="glass card-adv reveal"><span class="adv-ico">📄</span><h3>Договор с фиксированной сметой</h3><p>Все работы, сроки и цены — в договоре. Смета не вырастет в процессе.</p></div>
+      <div class="glass card-adv reveal"><span class="adv-ico">📐</span><h3>Качество под уровень</h3><p>Стены и стяжка по лазеру, аккуратные швы. Гарантия 3 года на работы.</p></div>
+      <div class="glass card-adv reveal"><span class="adv-ico">⚡</span><h3>5 бригад — без очереди</h3><p>Начинаем ваш объект сейчас. Сроки закреплены и соблюдаются.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== СТРАХИ → РЕШЕНИЕ ====================== -->
+<section class="section" id="fears">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Закрываем возражения</span>
+      <h2>Знаем, чего боятся при ремонте.<br>И убираем каждый риск</h2>
+    </div>
+    <div class="glass fears-table reveal">
+      <div class="fear-row head"><div>Страх клиента</div><div>Как мы решаем</div></div>
+      <div class="fear-row"><div>«Сбегут с предоплатой»</div><div>Оплата <b>по факту</b> выполненного этапа. Вперёд вы не платите.</div></div>
+      <div class="fear-row"><div>«Смета вырастет в 1,5–2 раза»</div><div>Фиксированная смета в договоре. Доп. работы — только с вашего письменного согласия.</div></div>
+      <div class="fear-row"><div>«Затянут сроки»</div><div>Сроки прописаны в договоре по этапам.</div></div>
+      <div class="fear-row"><div>«Бросят объект недоделанным»</div><div>Поэтапная приёмка: пока этап не принят — следующий не оплачивается.</div></div>
+      <div class="fear-row"><div>«Пришлют неквалифицированных»</div><div>Профильные бригады, опыт 5+ лет, сотни сданных объектов.</div></div>
+      <div class="fear-row"><div>«Брак вскроется через год»</div><div>Гарантия 3 года. Устраняем по гарантии бесплатно.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== КВИЗ-КАЛЬКУЛЯТОР ====================== -->
+<section class="section" id="calc">
+  <div class="container">
+    <div class="glass quiz reveal">
+      <div class="quiz-head">
+        <span class="eyebrow">Калькулятор</span>
+        <h2>Рассчитайте стоимость ремонта за 1 минуту</h2>
+        <p>Ответьте на 5 вопросов — пришлём ориентир по цене и срокам. Точная смета — на бесплатном замере.</p>
+      </div>
+      <div class="quiz-body">
+        <div class="quiz-progress"><span class="quiz-bar" style="width:20%"></span></div>
+        <div class="quiz-steps">
+          <div class="quiz-step active" data-step="1"><h4>1. Тип объекта</h4><div class="opts"><button>Новостройка без отделки</button><button>Новостройка предчистовая</button><button>Вторичка</button></div></div>
+          <div class="quiz-step" data-step="2"><h4>2. Площадь</h4><div class="opts"><button>до 40 м²</button><button>40–60 м²</button><button>60–90 м²</button><button>90+ м²</button></div></div>
+          <div class="quiz-step" data-step="3"><h4>3. Что нужно</h4><div class="opts"><button>Под ключ полностью</button><button>Частично</button><button>Только черновые</button><button>Только чистовые</button></div></div>
+          <div class="quiz-step" data-step="4"><h4>4. Уровень</h4><div class="opts"><button>Эконом</button><button>Средний</button><button>Премиум / дизайн-проект</button></div></div>
+          <div class="quiz-step" data-step="5"><h4>5. Когда планируете начать</h4><div class="opts"><button>Сейчас</button><button>В течение месяца</button><button>Выбираю подрядчика</button></div></div>
+          <div class="quiz-step quiz-final" data-step="6">
+            <h4>Расчёт готов! 🎉</h4>
+            <p>Куда прислать смету-ориентир и примеры похожих работ?</p>
+            <form class="quiz-form" onsubmit="return false">
+              <input type="text" placeholder="Ваше имя" required>
+              <input type="tel" placeholder="Телефон / WhatsApp" required>
+              <button class="btn btn-primary btn-lg" type="submit">Получить расчёт →</button>
+              <span class="form-note">Перезвоним за 5 минут. Без спама.</span>
+            </form>
+          </div>
+        </div>
+        <div class="quiz-nav"><button class="quiz-back" disabled>← Назад</button><span class="quiz-count">Шаг 1 из 5</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== ДО / ПОСЛЕ ====================== -->
+<section class="section" id="works">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Наши работы</span>
+      <h2>До и после: реальные объекты в Краснодаре</h2>
+    </div>
+
+    <div class="glass ba-wrap reveal">
+      <div class="ba" id="ba">
+        <img src="assets/after.jpg" alt="После ремонта" class="ba-after">
+        <div class="ba-before-wrap"><img src="assets/before.jpg" alt="До ремонта" class="ba-before"></div>
+        <div class="ba-handle"><span>‹ ›</span></div>
+        <span class="ba-tag ba-tag-before">До</span>
+        <span class="ba-tag ba-tag-after">После</span>
+      </div>
+      <p class="ba-cap">ЖК «Самолёт», 2-комн., 58 м² · ремонт под ключ · 3,5 мес.</p>
+    </div>
+
+    <div class="gallery">
+      <figure class="glass g-item reveal"><img src="assets/obj1.jpg" alt="" loading="lazy"><figcaption>ЖК «Догма Парк» · 1-комн · 42 м²</figcaption></figure>
+      <figure class="glass g-item reveal"><img src="assets/obj4.jpg" alt="" loading="lazy"><figcaption>ЖК «Цитрус» · 3-комн · 82 м²</figcaption></figure>
+      <figure class="glass g-item reveal"><img src="assets/obj2.jpg" alt="" loading="lazy"><figcaption>ЖК «Опера» · студия · 28 м²</figcaption></figure>
+      <figure class="glass g-item reveal"><img src="assets/obj5.jpg" alt="" loading="lazy"><figcaption>Восточно-Кругликовский · 61 м²</figcaption></figure>
+      <figure class="glass g-item reveal"><img src="assets/obj6.jpg" alt="" loading="lazy"><figcaption>Вторичка, центр · 54 м²</figcaption></figure>
+      <figure class="glass g-item reveal"><img src="assets/obj3.jpg" alt="" loading="lazy"><figcaption>Санузел под ключ · 6 м²</figcaption></figure>
+    </div>
+    <div class="center reveal"><a href="#" class="btn btn-glass">Смотреть все работы в Telegram →</a></div>
+  </div>
+</section>
+
+<!-- ====================== ОТЗЫВЫ ====================== -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Отзывы</span>
+      <h2>Что говорят наши заказчики</h2>
+    </div>
+    <div class="cards-3">
+      <div class="glass review reveal"><div class="rev-top"><img src="assets/ava1.jpg" alt=""><div><b>Марина К.</b><span class="stars">★★★★★</span></div></div><p>«Делали 2-комнатную в Самолёте. Сметы держались до копейки, платили по этапам. Сдали на неделю раньше срока.»</p><span class="rev-tag">ЖК «Самолёт»</span></div>
+      <div class="glass review reveal"><div class="rev-top"><img src="assets/ava2.jpg" alt=""><div><b>Дмитрий Р.</b><span class="stars">★★★★★</span></div></div><p>«Брал ремонт под сдачу. Понравилось, что без предоплаты за невыполненное. Уже отдал ребятам вторую квартиру.»</p><span class="rev-tag">Инвест-ремонт</span></div>
+      <div class="glass review reveal"><div class="rev-top"><img src="assets/ava3.jpg" alt=""><div><b>Елена и Сергей</b><span class="stars">★★★★★</span></div></div><p>«Помогли с материалами, сэкономили прилично. Качество плитки и стен — идеальное, всё по уровню.»</p><span class="rev-tag">Дизайн-проект</span></div>
+    </div>
+    <p class="reviews-note reveal">Видео-отзывы прямо в готовых квартирах — в нашем Telegram-канале. Отзывы также можно проверить на Яндекс&nbsp;Картах и&nbsp;2ГИС.</p>
+  </div>
+</section>
+
+<!-- ====================== ЭТАПЫ ====================== -->
+<section class="section" id="process">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Как мы работаем</span>
+      <h2>Ремонт проходит в 5 шагов</h2>
+    </div>
+    <div class="steps">
+      <div class="glass step reveal"><span class="step-n">01</span><h3>Бесплатный замер</h3><p>Приедем, обмерим, обсудим задачу и материалы.</p></div>
+      <div class="glass step reveal"><span class="step-n">02</span><h3>Договор и смета</h3><p>Всё на бумаге: объём, цена, сроки. Цена фиксируется.</p></div>
+      <div class="glass step reveal"><span class="step-n">03</span><h3>Ремонт по этапам</h3><p>Черновой → инженерия → чистовой. Контроль качества по уровню.</p></div>
+      <div class="glass step reveal"><span class="step-n">04</span><h3>Оплата по факту</h3><p>Приняли этап → оплатили. Не раньше.</p></div>
+      <div class="glass step reveal"><span class="step-n">05</span><h3>Сдача и гарантия</h3><p>Финальная приёмка, гарантия 3 года на работы.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== ЧТО ВХОДИТ ====================== -->
+<section class="section" id="scope">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Полный цикл</span>
+      <h2>Делаем всё под ключ — от стяжки до мебели</h2>
+    </div>
+    <div class="glass scope-grid reveal">
+      <span>✓ Черновые работы, стяжка, штукатурка под лазер</span>
+      <span>✓ Электрика и сантехника (разводка + чистовой монтаж)</span>
+      <span>✓ Плитка, малярные работы, поклейка обоев</span>
+      <span>✓ Натяжные потолки</span>
+      <span>✓ Санузел под ключ</span>
+      <span>✓ Чистовая отделка</span>
+      <span>✓ Установка и сборка мебели</span>
+      <span>✓ Помощь с выбором и закупкой материалов</span>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== ЦЕНЫ ====================== -->
+<section class="section" id="prices">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Стоимость</span>
+      <h2>Прозрачные форматы ремонта</h2>
+    </div>
+    <div class="cards-3">
+      <div class="glass price reveal"><h3>Эконом</h3><div class="price-val">от 7 500 <span>₽/м²</span></div><p>Под сдачу, бюджетный финиш</p><a href="#calc" class="btn btn-glass">Рассчитать</a></div>
+      <div class="glass price featured reveal"><span class="price-badge">Популярный</span><h3>Средний / комфорт</h3><div class="price-val">от 14 000 <span>₽/м²</span></div><p>Для себя — качественно и надолго</p><a href="#calc" class="btn btn-primary">Рассчитать</a></div>
+      <div class="glass price reveal"><h3>Премиум / дизайн</h3><div class="price-val">от 23 000 <span>₽/м²</span></div><p>Дизайнерский ремонт по проекту</p><a href="#calc" class="btn btn-glass">Рассчитать</a></div>
+    </div>
+    <p class="prices-note reveal">Точную смету называем только после бесплатного замера — без «вилок» и сюрпризов. Цена в договоре фиксируется.</p>
+  </div>
+</section>
+
+<!-- ====================== МАТЕРИАЛЫ ====================== -->
+<section class="section" id="materials">
+  <div class="container">
+    <div class="glass materials reveal">
+      <div class="materials-txt">
+        <span class="eyebrow">Помощь с материалами</span>
+        <h2>Не разбираетесь в материалах? Поможем</h2>
+        <p>Подберём материалы под бюджет и задачу, свозим в магазины или закупим сами. Со скидками поставщиков — часто выгоднее, чем покупать самому.</p>
+        <a href="#contact" class="btn btn-primary">Получить консультацию</a>
+      </div>
+      <div class="materials-img" style="background-image:url('assets/obj4.jpg')"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== FAQ ====================== -->
+<section class="section" id="faq">
+  <div class="container narrow">
+    <div class="section-head reveal">
+      <span class="eyebrow">Частые вопросы</span>
+      <h2>Отвечаем на главное</h2>
+    </div>
+    <div class="faq-list">
+      <div class="glass faq-item reveal"><button class="faq-q">Правда без предоплаты?<i>+</i></button><div class="faq-a"><p>Да. Вы оплачиваете каждый этап только после приёмки. Стартовый взнос идёт на закупку материалов и фиксируется в договоре.</p></div></div>
+      <div class="glass faq-item reveal"><button class="faq-q">Смета точно не вырастет?<i>+</i></button><div class="faq-a"><p>Цена работ в договоре фиксирована. Доп. работы — только с вашего согласия и отдельной строкой.</p></div></div>
+      <div class="glass faq-item reveal"><button class="faq-q">Сколько длится ремонт?<i>+</i></button><div class="faq-a"><p>1-комнатная — 2,5–3,5 мес, 2-комнатная — 3,5–5 мес. Точные сроки фиксируются в договоре.</p></div></div>
+      <div class="glass faq-item reveal"><button class="faq-q">Есть рассрочка?<i>+</i></button><div class="faq-a"><p>Да, рассрочка 0%. Условия обсудим на замере.</p></div></div>
+      <div class="glass faq-item reveal"><button class="faq-q">Работаете с дизайн-проектом?<i>+</i></button><div class="faq-a"><p>Да, реализуем проект любого дизайнера. При необходимости подключим своего.</p></div></div>
+      <div class="glass faq-item reveal"><button class="faq-q">В каких районах работаете?<i>+</i></button><div class="faq-a"><p>Весь Краснодар и пригороды: Прикубанский округ и целевые ЖК — Самолёт, Догма Парк, Опера, Цитрус, Восточно-Кругликовский и др.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== ФИНАЛЬНЫЙ CTA ====================== -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="glass contact reveal">
+      <div class="contact-txt">
+        <h2>Получите бесплатный замер<br>и точную смету</h2>
+        <p>Приедем в удобное время, обмерим и назовём честную цену. Без обязательств.</p>
+        <div class="contact-alt">
+          <span>Удобнее в мессенджере?</span>
+          <a href="#" class="btn btn-glass">WhatsApp</a>
+          <a href="#" class="btn btn-glass">Telegram</a>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="return false">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="tel" placeholder="Телефон / WhatsApp" required>
+        <input type="text" placeholder="ЖК / район (необязательно)">
+        <button class="btn btn-primary btn-lg" type="submit">Записаться на бесплатный замер →</button>
+        <label class="consent"><input type="checkbox" required> Согласен с политикой конфиденциальности</label>
+        <span class="form-note">Ответим в течение 5 минут.</span>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== FOOTER ====================== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="foot-brand"><span class="brand-mark">⌂</span> Ремонт<b>ПодКлюч</b><p>Ремонт квартир под ключ в Краснодаре. Договор · оплата по факту · гарантия.</p></div>
+    <div class="foot-col"><h4>Навигация</h4><a href="#works">Работы</a><a href="#prices">Цены</a><a href="#process">Этапы</a><a href="#faq">Вопросы</a></div>
+    <div class="foot-col"><h4>Контакты</h4><a href="tel:+70000000000" data-phone>+7 (000) 000-00-00</a><a href="#">Telegram-канал</a><a href="#">WhatsApp</a><span>Краснодар и пригороды</span></div>
+    <div class="foot-col"><h4>Документы</h4><a href="#">Договор-оферта</a><a href="#">Политика конфиденциальности</a></div>
+  </div>
+  <div class="container foot-copy">© 2026 РемонтПодКлюч · ИП/ООО [реквизиты]</div>
+</footer>
+
+<!-- кнопка-якорь снизу на мобиле -->
+<a href="#contact" class="mobile-cta">Бесплатный замер</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
